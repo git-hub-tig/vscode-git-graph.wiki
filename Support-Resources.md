@@ -1,6 +1,8 @@
 # Next step
 
-Working on the feature that shows and filters the `Git Tags` in the Repo.
+Welcome, new idea.
+
+[Have Done] Working on the feature that shows and filters the `Git Tags` in the Repo.
 
 # Question
 
